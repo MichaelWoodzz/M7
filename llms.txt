@@ -1,0 +1,21 @@
+# M7
+
+> M7 is an AI implementation and business consulting firm that helps organizations select and set up AI tools, automate recurring workflows, and connect existing business applications.
+
+M7 works with business, operations, and IT teams. Engagements can include assessing the current process, defining a focused scope, configuring or building the solution, testing it with users, and providing documentation and training for handoff.
+
+- AI setup and implementation: tool selection, configuration, and team assistants for research, documents, and internal knowledge.
+- Workflow automation and systems integration: connect existing applications and automate recurring administrative, customer communication, and internal processes.
+- Reporting automation: organize business data and improve recurring spreadsheets, dashboards, and management reports.
+- Private AI planning: map data access and human review. One example is helping staff find an approved procedure and verify its document revision and source passage.
+
+## Services and resources
+
+- [AI implementation and workflow automation services](https://m7firm.com/#services): AI strategy and setup, systems integration, operations consulting, and management reporting.
+- [Implementation approach](https://m7firm.com/#approach): Assessment, scope, configuration or development, validation, and handoff.
+- [Private AI workflow field guide](https://m7firm.com/private-ai-guide.html): How to choose a task, map who can access the data, and test human review.
+
+## Contact
+
+- [Discuss a project with M7](https://m7firm.com/#start): Share the workflow you want to improve and the systems involved.
+- [Email M7](mailto:bd@m7firm.com): Business and consulting inquiries.
